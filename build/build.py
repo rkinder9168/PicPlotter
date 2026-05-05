@@ -73,6 +73,9 @@ def build_executable():
         "--hidden-import=PIL",
         "--hidden-import=PIL.Image",
         "--hidden-import=PIL.ExifTags",
+        # CA bundle for HTTPS (Netlify, Google Drive, oauth, map tiles)
+        "--hidden-import=certifi",
+        "--collect-data=certifi",
         # Hidden imports for pywebview
         "--hidden-import=webview",
         # Hidden imports for src modules

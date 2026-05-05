@@ -13,8 +13,6 @@ datas = [
     (f'{WSL_PROJECT}\\assets\\icon.ico', 'assets'),
     (f'{WSL_PROJECT}\\assets\\app.html', 'assets'),
 ]
-if os.path.exists(ICON_PATH):
-    datas.append((ICON_PATH, 'assets'))
 
 a = Analysis(
     [f'{WSL_PROJECT}\\src\\main.py'],
@@ -26,6 +24,7 @@ a = Analysis(
         'PIL',
         'PIL.Image',
         'PIL.ExifTags',
+        'certifi',
         'webview',
         'src',
         'src.exif_extractor',
